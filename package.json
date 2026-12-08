@@ -15,22 +15,22 @@
     "bootstrap": "^5.3.9",
     "bootstrap-icons": "^1.13.2",
     "jzip": "^1.0.0",
-    "marked": "^18.3.0",
+    "marked": "^18.4.0",
     "pyodide": "^314.0.8",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "sass": "^1.108.2"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "eslint": "^9.39.5",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
     "http-server": "^14.1.1",
-    "vite": "^8.4.0"
+    "vite": "^8.4.1"
   }
 }
